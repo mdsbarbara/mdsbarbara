@@ -1,4 +1,12 @@
-## Hi there 👋
+## Olá! Eu sou a Bárbara 🌙
+
+
+### Sobre mim: 
+
+- 🦠 Bacharel em Ciências Biológicas com MBA em Gestão da Qualidade e Engenharia da Produção e cinco anos de experiência com Gestão da Qualidade Industrial. 
+- 🔭 Atualmente em transição de carreira para a área de Análise de Dados. 
+- 📙 Estou estudando: SQL, Python para análise de dados, visualização de dados (Power BI e Data Studio).
+
 
 <!--
 **mdsbarbara/mdsbarbara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
