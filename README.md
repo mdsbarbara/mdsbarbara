@@ -4,8 +4,9 @@
 ### Sobre mim: 
 
 - 🦠 Bacharel em Ciências Biológicas com MBA em Gestão da Qualidade e Engenharia da Produção e cinco anos de experiência com Gestão da Qualidade Industrial. 
-- 🔭 Atualmente em transição de carreira para a área de Análise de Dados. 
+- 🔭 Atualmente em transição de carreira para a área de Dados. 
 - 📙 Estou estudando: SQL, Python para análise de dados, visualização de dados (Power BI e Data Studio).
+- :chart_with_upwards_trend: Power BI Data Analyst Associate (Microsoft Certified).
 
 
 <!--
